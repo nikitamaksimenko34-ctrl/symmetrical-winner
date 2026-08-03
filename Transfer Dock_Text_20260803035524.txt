@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мастер на все руки | Автозвук, кровля, сигнализации</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #1e1e1e;
+            color: #f0f0f0;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            background: #2b2b2b;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #ffb347;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #ffb347;
+            margin-top: 30px;
+            border-bottom: 2px solid #ffb347;
+            padding-bottom: 10px;
+        }
+
+        .subhead {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+
+        .service {
+            background: #3a3a3a;
+            padding: 15px;
+            border-radius: 12px;
+            margin: 15px 0;
+            border-left: 4px solid #ffb347;
+        }
+
+        .service h3 {
+            color: #ffb347;
+        }
+
+        .price {
+            display: inline-block;
+            background: #ffb347;
+            color: #1e1e1e;
+            font-weight: bold;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-top: 8px;
+            font-size: 0.9rem;
+        }
+
+        .contact {
+            background: #3a3a3a;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .contact a {
+            color: #ffb347;
+            text-decoration: none;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔊 Мастер на все руки</h1>
+        <div class="subhead">Автозвук • Кровля • Сигнализации • Шумоизоляция</div>
+
+        <p>Работаю в <strong>станице Архонская</strong> и по окрестностям. Без посредников, с душой и без колхоза.</p>
+
+        <h2>Что я делаю</h2>
+
+        <div class="service">
+            <h3>🚗 Установка автозвука</h3>
+            <p>Магнитолы, динамики, усилители, сабы. Короба под заказ. Настройка под твой жанр (рэп, электроника, рок).</p>
+            <span class="price">от 2000 ₽</span>
+        </div>
+
+        <div class="service">
+            <h3>🔐 Сигнализации и парктроники</h3>
+            <p>Установка сигнализаций, автозапуск, камеры заднего вида. Любые авто — от старых до новых.</p>
+            <span class="price">от 3000 ₽</span>
+        </div>
+
+        <div class="service">
+            <h3>🔇 Шумоизоляция</h3>
+            <p>Двери, капот, багажник, арки. Делаю тихо, чтобы музыка играла только внутри.</p>
+            <span class="price">от 5000 ₽</span>
+        </div>
+
+        <div class="service">
+            <h3>🛠️ Кровельные работы</h3>
+            <p>Кровля, водостоки, мансардные окна, ремонт старой крыши. Работаю без посредников, с гарантией.</p>
+            <span class="price">Договорная</span>
+        </div>
+
+        <h2>📸 Примеры работ</h2>
+        <p>Фотоотчёты выкладываю в Telegram-канале. Подписывайся, чтобы видеть процесс и результат.</p>
+        <ul>
+            <li>🔹 Установка 12" саба + моноблок</li>
+            <li>🔹 Полная шумоизоляция внедорожника</li>
+            <li>🔹 Кровля коттеджа под ключ</li>
+        </ul>
+
+        <div class="contact">
+            <p>📞 <a href="tel:+79881234567">+7 988 123-45-67</a></p>
+            <p>📱 Telegram / WhatsApp: <a href="https://t.me/your_nick">@your_nick</a></p>
+            <p style="margin-top: 10px; font-size: 0.9rem; color: #aaa;">Работаю по предварительной записи. Выезд по району — бесплатно.</p>
+        </div>
+
+        <div class="footer">
+            © 2026 Мастер на все руки • станица Архонская
+        </div>
+    </div>
+</body>
+</html>
